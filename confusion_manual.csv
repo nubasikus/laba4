@@ -1,0 +1,5 @@
+﻿true_category,publish,moderation,chat,promotion
+publish,1,2,0,1
+moderation,0,2,1,1
+chat,0,0,4,0
+promotion,0,0,0,4
